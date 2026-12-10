@@ -5,7 +5,7 @@ Second-year Computer Science undergraduate at the **Technical University of Cluj
 ### About Me
 - **Education:** B.Sc. in Computer Science @ Technical University of Cluj-Napoca (`2025 – 2029`)
 - **Core Interests:** Backend & Distributed Systems, Applied Machine Learning, Software Architecture, and Digital Logic Design
-- **Recent Milestones:**
+- **Highlights:**
   - Completed **HarvardX CS50's Introduction to Artificial Intelligence with Python**, implementing 12 projects across search, logic, Bayesian inference, CSPs, reinforcement learning, CNNs, and NLP
   - Competed in the **CodeRun IT Marathon (7th Edition)** by BEST Cluj-Napoca across distributed systems design, cloud security, C++/SDL3 game programming, robotics, and IAM
   - Two-time **DpIT Academy** alumnus (`2023` & `2024`), mentored by **msg systems** and **Tech Breeze** (placing **5th overall** in 2024 with a Meta Quest VR speech-to-subtitle accessibility prototype)
