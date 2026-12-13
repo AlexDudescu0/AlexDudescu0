@@ -23,7 +23,7 @@ Second-year Computer Science undergraduate at the **Technical University of Cluj
 ### Featured Projects
 - **[Distributed War Simulation Engine](https://github.com/AlexDudescu0/distributed-war-simulator)** — Containerized backend service (`Python`, `Django`, `Celery`, `Redis`, `PostgreSQL`, `Docker`) that ingests paginated HTTP battle batches asynchronously and executes parallel combat simulations with atomic state updates.
 - **[Heart Disease Risk Classification](https://github.com/AlexDudescu0/heart-disease-classification)** — End-to-end supervised ML pipeline (`Python`, `scikit-learn`, `pandas`, `NumPy`) predicting cardiovascular risk across 303 clinical records, achieving **90% recall** and **89% ROC-AUC**.
-- **[ConnectWave Backend](https://github.com/AlexDudescu0/connectwave-backend)** — Multi-user RESTful API (`Python`, `Flask`, `SQL`) built with a 3-tier **Controller–Service–Repository** architecture to manage profiles, friend networks, and social activities.
+- **[ConnectWave Backend](https://github.com/AlexDudescu0/ConnectWave-BE)** — Multi-user RESTful API (`Python`, `Flask`, `SQL`) built with a 3-tier **Controller–Service–Repository** architecture to manage profiles, friend networks, and social activities.
 - **[FPGA Stopwatch & Countdown Timer](https://github.com/AlexDudescu0/fpga-stopwatch-timer)** — Digital stopwatch and timer implemented in `VHDL` for Xilinx FPGAs, featuring a modular Control Unit / Execution Unit datapath and Vivado simulation testbenches.
 - **[CS50 AI Projects](https://github.com/AlexDudescu0/cs50-ai)** — Complete implementations for all 12 projects from Harvard's CS50 AI curriculum.
 
